@@ -1,0 +1,18 @@
+[versions]
+
+buildVersion = "0.0.1-SNAPSHOT"
+
+assertj = "3.27.7"
+dokka = "2.3.0"
+junit = "6.1.3"
+logback = "1.6.8"
+publish-vanniktech = "0.37.0"
+
+[libraries]
+
+assertj = { module = "org.assertj:assertj-core", version.ref = "assertj" }
+dokka = { group = "org.jetbrains.dokka-javadoc", name = "org.jetbrains.dokka-javadoc.gradle.plugin", version.ref = "dokka" }
+junit-bom = { module = "org.junit:junit-bom", version.ref = "junit" }
+logback-classic = { module = "ch.qos.logback:logback-classic", version.ref = "logback" }
+publish-vanniktech = { group = "com.vanniktech.maven.publish", name = "com.vanniktech.maven.publish.gradle.plugin", version.ref = "publish-vanniktech" }
+

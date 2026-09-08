@@ -16,3 +16,9 @@ log/
 target/
 /release.properties
 /pom.xml.releaseBackup
+
+tmp/
+*.log
+.github/
+.gradle/
+build/
